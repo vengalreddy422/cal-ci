@@ -41,3 +41,4 @@ def test_factorial(calc):
 def test_factorial_negative(calc):
     with pytest.raises(ValueError):
         calc.factorial(-3)
+        
